@@ -1,8 +1,8 @@
-# Efficient World Action Model Inference with Adaptive Intermediate States
+# WAMachine: Rethinking World–Action Models through State Continuity
 
-Training-free inference through adaptive intermediate states.
+Stateful inference for closed-loop World–Action Models. Manuscript dated November 19, 2026.
 
-[Project page](https://parrotkk.github.io/WAMachine_page/) · [Paper](assets/paper/wamachine.pdf) · [Code](https://github.com/RSIScience/WAMachine)
+[Project page](https://wamachine.likun.tech/) · [Paper](assets/paper/wamachine.pdf) · [Code](https://github.com/RSIScience/WAMachine)
 
 ## Overview
 
@@ -41,13 +41,12 @@ Speedups are measured against Native on matched 200-episode subsets. Task-succes
 
 ```bibtex
 @misc{liu2026wamachine,
-  title  = {Efficient World Action Model Inference with
-            Adaptive Intermediate States},
-  author = {Liu, Zhinan and Han, Haozhi and Zhang, Ruge and
-            Ma, Teng and Ma, Tao and Liu, Zheng and
-            Chen, Yifeng and Zhang, Yunquan and Cao, Ting and
-            Liu, Yunxin and Li, Kun},
+  title  = {{WAMachine}: Rethinking World--Action Models through State Continuity},
+  author = {Liu, Zhinan and Han, Haozhi and Zhang, Ruge and Wang, Sa and
+            Zhang, Yunquan and Chen, Yifeng and Ma, Teng and Liu, Zheng and
+            Ma, Tao and Cao, Ting and Liu, Yunxin and Li, Kun},
   year   = {2026},
+  month  = nov,
   note   = {Manuscript}
 }
 ```

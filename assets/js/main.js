@@ -127,8 +127,8 @@
   }
   if (data && data.ablation) {
     $('#ablation-body').innerHTML = data.ablation.map(row => {
-      const [name, tr, or, rr, graph, gpu, o2a, sr] = row;
-      const flags = [tr, or, rr, graph].map(enabled => enabled ? '<td class="center"><span class="check" aria-label="Enabled">✓</span></td>' : '<td class="center"><span class="dash" aria-label="Disabled">–</span></td>').join('');
+      const [name, tr, or, rr, gpu, o2a, sr] = row;
+      const flags = [tr, or, rr].map(enabled => enabled ? '<td class="center"><span class="check" aria-label="Enabled">✓</span></td>' : '<td class="center"><span class="dash" aria-label="Disabled">–</span></td>').join('');
       return `<tr class="${name === 'WAMachine' ? 'ours' : name === 'Native' ? 'native' : ''}"><th scope="row">${escapeHTML(name)}</th>${flags}<td class="num">${number(gpu)}</td><td class="num">${number(o2a)}</td><td class="num">${number(sr, 1)}</td></tr>`;
     }).join('');
   }
@@ -138,12 +138,11 @@
   const dialogBody = $('#dialog-body');
   const zoomButton = $('#dialog-zoom');
   let previousOverflow = '';
-  const titles = { 'execution-figure': 'Figure 1 · The main idea of WAMachine', 'framework-figure': 'Figure 3 · The framework of WAMachine', 'analysis-figure': 'Figure 2 · Evidence for state continuity' };
   $$('.zoomable').forEach(link => link.addEventListener('click', event => {
     if (typeof dialog.showModal !== 'function') return;
     event.preventDefault();
     const title = link.dataset.title || 'Paper figure';
-    $('#dialog-title').textContent = titles[link.closest('figure').id] || title;
+    $('#dialog-title').textContent = title;
     $('#dialog-image').src = link.href;
     $('#dialog-image').alt = title;
     $('#dialog-original').href = link.dataset.original;

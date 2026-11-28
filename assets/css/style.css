@@ -1111,3 +1111,16 @@ a.resource-card:hover{border-color:var(--line);transform:none;color:var(--blue-d
   .success-summary strong{font-size:20px}
   .ablation-copy{width:100%;font-size:14px}
 }
+
+.continuity-grid,.study-pair{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:28px;
+  align-items:start;
+}
+.continuity-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.continuity-grid .paper-figure,.study-pair .paper-figure{min-width:0}
+@media(max-width:900px){
+  .continuity-grid,.study-pair{grid-template-columns:minmax(0,1fr);gap:0}
+}
+.hero h1{text-wrap:balance}
